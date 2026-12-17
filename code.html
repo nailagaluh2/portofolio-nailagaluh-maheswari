@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naila Galuh Maheswari | Teknologi Laboratorium Medis</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        medical: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#134e4a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-700 font-sans antialiased selection:bg-medical-100 selection:text-medical-900">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/60">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-lg font-bold tracking-tight text-slate-900 flex items-center gap-2">
+                <span class="w-8 h-8 rounded-lg bg-medical-600 text-white flex items-center justify-center">
+                    <i data-lucide="microscope" class="w-4 h-4"></i>
+                </span>
+                Naila<span class="text-medical-600">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                <a href="#tentang" class="hover:text-medical-600 transition-colors">Tentang</a>
+                <a href="#pengalaman" class="hover:text-medical-600 transition-colors">Pengalaman</a>
+                <a href="#pendidikan" class="hover:text-medical-600 transition-colors">Pendidikan & Pelatihan</a>
+                <a href="#kemampuan" class="hover:text-medical-600 transition-colors">Kemampuan</a>
+                <a href="#kontak" class="px-4 py-2 rounded-full bg-medical-600 text-white hover:bg-medical-700 transition-colors">Hubungi Saya</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden p-2 text-slate-600 hover:text-slate-900 focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 text-sm font-medium">
+            <a href="#tentang" class="block hover:text-medical-600">Tentang</a>
+            <a href="#pengalaman" class="block hover:text-medical-600">Pengalaman</a>
+            <a href="#pendidikan" class="block hover:text-medical-600">Pendidikan & Pelatihan</a>
+            <a href="#kemampuan" class="block hover:text-medical-600">Kemampuan</a>
+            <a href="#kontak" class="block text-medical-600 font-semibold">Hubungi Saya</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-28 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+            <!-- Hero Text -->
+            <div class="md:col-span-7 space-y-6 text-center md:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-medical-50 border border-medical-100 text-medical-700 text-xs font-semibold tracking-wide uppercase">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                    A journey of Knowledge, Care & Impact
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight leading-tight">
+                    Naila Galuh <span class="text-medical-600">Maheswari</span>
+                </h1>
+
+                <p class="text-lg sm:text-xl font-medium text-slate-600">
+                    Lulusan D4 Teknologi Laboratorium Medis
+                </p>
+
+                <p class="text-slate-500 leading-relaxed max-w-xl mx-auto md:mx-0">
+                    Tenaga laboratorium medis yang teliti dan berorientasi pada detail, berkomitmen menjalankan pemeriksaan akurat sesuai Standar Operasional Prosedur (SOP) dan pengendalian mutu demi mendukung diagnosis pasien yang optimal.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2">
+                    <a href="#pengalaman" class="w-full sm:w-auto px-6 py-3 rounded-full bg-medical-600 text-white font-medium hover:bg-medical-700 transition-all shadow-sm shadow-medical-600/20 flex items-center justify-center gap-2">
+                        Lihat Pengalaman
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="mailto:nailagaluh2@gmail.com" class="w-full sm:w-auto px-6 py-3 rounded-full bg-white text-slate-700 border border-slate-200 font-medium hover:border-medical-500 hover:text-medical-600 transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        Kirim Email
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="md:col-span-5 flex justify-center">
+                <div class="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96">
+                    <!-- Decorative soft background circle -->
+                    <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-medical-100 to-sky-50 -rotate-3"></div>
+                    <div class="relative w-full h-full rounded-3xl overflow-hidden bg-white shadow-lg border-4 border-white">
+                        <!-- Google Drive Image Embed -->
+                        <img 
+                            src="https://drive.google.com/thumbnail?id=1ZsTYpV00tu3_gyTawfE5OTZvokX3H_1H&sz=w1000" 
+                            alt="Foto Profil Naila Galuh Maheswari"
+                            class="w-full h-full object-cover object-top"
+                        >
+                    </div>
+                    <!-- Floating badge -->
+                    <div class="absolute -bottom-4 -left-4 bg-white px-4 py-2.5 rounded-2xl shadow-md border border-slate-100 flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-full bg-medical-50 text-medical-600 flex items-center justify-center">
+                            <i data-lucide="shield-check" class="w-4 h-4"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-[11px] text-slate-400 font-medium">IPK Kumulatif</p>
+                            <p class="text-sm font-bold text-slate-900">3.69 / 4.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Saya Section -->
+    <section id="tentang" class="py-20 bg-white border-y border-slate-200/60 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="max-w-3xl">
+                <h2 class="text-sm font-semibold text-medical-600 uppercase tracking-wider mb-2">Profil Singkat</h2>
+                <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-6">Dedikasi pada Presisi & Keselamatan Pasien</h3>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                    Lulusan D4 Teknologi Laboratorium Medis Universitas Muhammadiyah Semarang yang memiliki pengalaman praktik di laboratorium rumah sakit pada bidang <strong>kimia klinik, hematologi, mikrobiologi, imunologi, biologi molekuler, bank darah, dan patologi anatomi</strong>. Terbiasa bekerja sesuai Standar Operasional Prosedur (SOP) dan pengendalian mutu (Quality Control), serta didukung pelatihan <em>Crossmatch</em> dan <em>Phlebotomy</em>.
+                </p>
+            </div>
+
+            <!-- Highlights Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <i data-lucide="award" class="w-6 h-6 text-medical-600 mb-3"></i>
+                    <h4 class="text-2xl font-bold text-slate-900">3.69 / 4.00</h4>
+                    <p class="text-sm text-slate-500 mt-1">IPK D4 Teknologi Laboratorium Medis</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <i data-lucide="hospital" class="w-6 h-6 text-medical-600 mb-3"></i>
+                    <h4 class="text-2xl font-bold text-slate-900">3 Institusi</h4>
+                    <p class="text-sm text-slate-500 mt-1">Pengalaman Magang Rumah Sakit & Industri</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <i data-lucide="check-circle-2" class="w-6 h-6 text-medical-600 mb-3"></i>
+                    <h4 class="text-2xl font-bold text-slate-900">2 Pelatihan</h4>
+                    <p class="text-sm text-slate-500 mt-1">Sertifikasi Crossmatch & Phlebotomy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman Magang Section -->
+    <section id="pengalaman" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-12">
+                <h2 class="text-sm font-semibold text-medical-600 uppercase tracking-wider mb-2">Rekam Jejak</h2>
+                <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">Pengalaman Magang</h3>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Experience 1 -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 hover:border-medical-200 transition-colors shadow-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900">RSUD Prof. Dr. Margono Soekardjo</h4>
+                            <p class="text-medical-600 font-medium text-sm">Laboratory Technician (Magang)</p>
+                        </div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold w-fit">
+                            Agustus – Oktober 2025
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside marker:text-medical-500">
+                        <li>Melaksanakan sampling pengambilan darah pada pasien sesuai prosedur flebotomi dan Standar Operasional Prosedur (SOP).</li>
+                        <li>Menjalankan serangkaian pemeriksaan laboratorium pada bidang kimia klinik, hematologi, mikrobiologi, biologi molekuler, dan imunologi.</li>
+                        <li>Mengerjakan pengujian <em>Crossmatch</em> (uji silang serasi) pada Unit Bank Darah untuk memastikan kecocokan darah pendonor dan penerima.</li>
+                        <li>Memproses serta mewarnai preparat jaringan pada unit Patologi Anatomi.</li>
+                        <li>Menerapkan tahapan pra-analitik, analitik, dan post-analitik serta pengendalian mutu (<em>Quality Control</em>) pada setiap pemeriksaan.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 hover:border-medical-200 transition-colors shadow-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900">RS Primaya Semarang</h4>
+                            <p class="text-medical-600 font-medium text-sm">Laboratory Technician (Magang)</p>
+                        </div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold w-fit">
+                            Agustus 2024
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside marker:text-medical-500">
+                        <li>Melakukan pemeriksaan laboratorium pada bidang kimia klinik, hematologi, dan imunologi sesuai prosedur yang berlaku.</li>
+                        <li>Melaksanakan tahapan pra-analitik, analitik, dan pasca-analitik dalam proses pemeriksaan sampel klinis.</li>
+                        <li>Melakukan persiapan, penanganan, dan pemrosesan sampel sesuai jenis pemeriksaan laboratorium.</li>
+                        <li>Mengoperasikan serta membantu persiapan peralatan pemeriksaan laboratorium sesuai arahan petugas.</li>
+                        <li>Menerapkan SOP, ketelitian kerja, dan prinsip keselamatan laboratorium dalam setiap tahapan pemeriksaan.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 hover:border-medical-200 transition-colors shadow-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900">PT Djago Semarang</h4>
+                            <p class="text-medical-600 font-medium text-sm">Quality Control (Magang)</p>
+                        </div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold w-fit">
+                            Januari – Februari 2022
+                        </span>
+                    </div>
+                    <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside marker:text-medical-500">
+                        <li>Melakukan penimbangan bahan baku secara presisi sesuai standar dan kebutuhan proses produksi.</li>
+                        <li>Melaksanakan pemeriksaan pengendalian mutu (<em>Quality Control</em>) terhadap bahan produksi untuk memastikan kesesuaiannya dengan standar perusahaan.</li>
+                        <li>Membantu proses pemeriksaan dan pemantauan kualitas bahan selama kegiatan produksi.</li>
+                        <li>Melakukan pengemasan hasil produksi secara manual sesuai prosedur operasional perusahaan.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pendidikan & Pelatihan Section -->
+    <section id="pendidikan" class="py-20 bg-white border-y border-slate-200/60 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Pendidikan -->
+            <div>
+                <h2 class="text-sm font-semibold text-medical-600 uppercase tracking-wider mb-2">Akademik</h2>
+                <h3 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                    <i data-lucide="graduation-cap" class="w-6 h-6 text-medical-600"></i>
+                    Pendidikan
+                </h3>
+                <div class="space-y-5 border-l-2 border-medical-100 pl-6">
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-medical-600 ring-4 ring-white"></span>
+                        <p class="text-xs font-semibold text-medical-600">2022 – 2026</p>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">Universitas Muhammadiyah Semarang</h4>
+                        <p class="text-sm text-slate-600">D4 Teknologi Laboratorium Medis (IPK: 3.69/4.00)</p>
+                    </div>
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-300 ring-4 ring-white"></span>
+                        <p class="text-xs font-semibold text-slate-500">2019 – 2022</p>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">SMK Yayasan Pharmasi Semarang</h4>
+                        <p class="text-sm text-slate-600">Jurusan Kimia Industri</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pelatihan -->
+            <div>
+                <h2 class="text-sm font-semibold text-medical-600 uppercase tracking-wider mb-2">Sertifikasi</h2>
+                <h3 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                    <i data-lucide="file-badge-2" class="w-6 h-6 text-medical-600"></i>
+                    Pelatihan
+                </h3>
+                <div class="space-y-4">
+                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="flex items-center justify-between mb-2">
+                            <h4 class="font-bold text-slate-900">Pelatihan Crossmatch</h4>
+                            <span class="text-xs font-medium text-medical-700 bg-medical-50 px-2.5 py-0.5 rounded-full">Juli 2025</span>
+                        </div>
+                        <p class="text-sm text-slate-600">Melakukan uji silang serasi untuk memastikan kecocokan darah pendonor dan penerima transfusi darah dengan ketelitian tinggi sesuai prosedur.</p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="flex items-center justify-between mb-2">
+                            <h4 class="font-bold text-slate-900">Pelatihan Phlebotomy</h4>
+                            <span class="text-xs font-medium text-medical-700 bg-medical-50 px-2.5 py-0.5 rounded-full">Juli 2025</span>
+                        </div>
+                        <p class="text-sm text-slate-600">Melakukan prosedur sampling pengambilan darah vena secara aman dan sesuai SOP dengan mengutamakan keselamatan pasien dan ketepatan penanganan sampel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kemampuan Section -->
+    <section id="kemampuan" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-10">
+                <h2 class="text-sm font-semibold text-medical-600 uppercase tracking-wider mb-2">Kompetensi</h2>
+                <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">Kemampuan Teknis & Personal</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Teknis -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm">
+                    <h4 class="font-bold text-slate-900 mb-4 flex items-center gap-2">
+                        <i data-lucide="flask-conical" class="w-5 h-5 text-medical-600"></i>
+                        Kemampuan Teknis
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Pra-analitik, Analitik & Post-analitik</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Flebotomi (Sampling Darah Vena)</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Kimia Klinik</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Hematologi</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Mikrobiologi</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Imunologi</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Biologi Molekuler</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Uji Silang Serasi (Crossmatch)</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Patologi Anatomi</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-medical-50 text-medical-700 text-xs font-medium border border-medical-100">Pengendalian Mutu (QC)</span>
+                    </div>
+                </div>
+
+                <!-- Personal -->
+                <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm">
+                    <h4 class="font-bold text-slate-900 mb-4 flex items-center gap-2">
+                        <i data-lucide="users" class="w-5 h-5 text-medical-600"></i>
+                        Kemampuan Personal
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium border border-slate-200">Kerja Sama Tim & Individu</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium border border-slate-200">Komunikasi Efektif</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium border border-slate-200">Ketelitian Tinggi</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium border border-slate-200">Kepatuhan terhadap SOP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak & Footer -->
+    <footer id="kontak" class="bg-slate-900 text-slate-300 py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 pb-12 border-b border-slate-800">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Mari Berkolaborasi</h3>
+                    <p class="text-slate-400 text-sm max-w-md leading-relaxed">
+                        Terbuka untuk peluang karier sebagai Tenaga Teknologi Laboratorium Medis di rumah sakit, klinik, maupun laboratorium kesehatan.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                    <a href="tel:+6288216231359" class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 transition-colors">
+                        <i data-lucide="phone" class="w-4 h-4 text-medical-500"></i>
+                        <span>+62 882-1623-1359</span>
+                    </a>
+                    <a href="mailto:nailagaluh2@gmail.com" class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 transition-colors">
+                        <i data-lucide="mail" class="w-4 h-4 text-medical-500"></i>
+                        <span>nailagaluh2@gmail.com</span>
+                    </a>
+                    <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/60">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-medical-500"></i>
+                        <span>Kota Semarang</span>
+                    </div>
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 transition-colors">
+                        <i data-lucide="linkedin" class="w-4 h-4 text-medical-500"></i>
+                        <span>Naila Galuh Maheswari</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+                <p>&copy; 2026 Naila Galuh Maheswari. Hak Cipta Dilindungi.</p>
+                <p>A journey of Knowledge, Care & Impact</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
